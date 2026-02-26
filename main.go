@@ -2,8 +2,9 @@ package main
 
 import (
 	"fmt"
-	"lab3/calcmetrics"
-	"lab3/datafile"
+
+	"github.com/DiasIssayev/lab3-water-metrics/calcmetrics"
+	"github.com/DiasIssayev/lab3-water-metrics/datafile"
 )
 
 const NORMAL = 250.0
